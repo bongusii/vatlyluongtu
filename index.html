@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUANTUM - Khám Phá Thế Giới Vi Mô</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #050505; color: #e5e7eb; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .glow-text { text-shadow: 0 0 20px rgba(0, 242, 254, 0.5); }
+        .quantum-gradient { background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 glass mt-4 mx-auto max-w-6xl inset-x-0 rounded-2xl px-6 py-3 flex justify-between items-center">
+        <div class="text-2xl font-extrabold tracking-tighter quantum-gradient bg-clip-text text-transparent">QUANTUM</div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium">
+            <a href="#" class="hover:text-cyan-400 transition">Trang Chủ</a>
+            <a href="#khai-niem" class="hover:text-cyan-400 transition">Khái Niệm</a>
+            <a href="#thi-nghiem" class="hover:text-cyan-400 transition">Thí Nghiệm</a>
+            <a href="#ung-dung" class="hover:text-cyan-400 transition">Ứng Dụng</a>
+        </div>
+        <button class="bg-cyan-500 hover:bg-cyan-600 text-black px-5 py-2 rounded-full text-xs font-bold transition duration-300">LIÊN HỆ</button>
+    </nav>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute w-full h-full opacity-20 pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-cyan-500 rounded-full blur-[120px] animate-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-600 rounded-full blur-[120px] opacity-50"></div>
+        </div>
+        
+        <div class="text-center z-10 px-4">
+            <h1 class="text-6xl md:text-8xl font-extrabold mb-6 tracking-tighter leading-none">
+                VẬT LÝ <span class="quantum-gradient bg-clip-text text-transparent glow-text">LƯỢNG TỬ</span>
+            </h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-lg mb-10 leading-relaxed font-light">
+                "Hiểu thế giới nhỏ nhất để thay đổi thế giới lớn nhất." <br>
+                Khám phá hành vi của các hạt hạ nguyên tử - nơi quy luật cổ điển dừng lại.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#khai-niem" class="quantum-gradient text-black px-8 py-4 rounded-xl font-bold hover:scale-105 transition transform duration-300">Bắt đầu hành trình</a>
+                <a href="#" class="glass px-8 py-4 rounded-xl font-bold hover:bg-white/5 transition">Tài liệu nghiên cứu</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="khai-niem" class="max-w-7xl mx-auto py-24 px-6">
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-4 italic border-l-4 border-cyan-500 pl-4">CÁC NGUYÊN LÝ CỐT LÕI</h2>
+            <p class="text-gray-500">Nền tảng kiến thức xây dựng nên cơ học lượng tử hiện đại.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass p-8 rounded-3xl hover:border-cyan-500/50 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-lg bg-cyan-500/10 flex items-center justify-center mb-6 text-cyan-400 group-hover:bg-cyan-500 group-hover:text-black transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 uppercase tracking-wider">Chồng chập</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Hạt tồn tại ở nhiều trạng thái cùng lúc cho đến khi được quan sát.</p>
+            </div>
+
+            <div class="glass p-8 rounded-3xl hover:border-purple-500/50 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-lg bg-purple-500/10 flex items-center justify-center mb-6 text-purple-400 group-hover:bg-purple-500 group-hover:text-black transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 uppercase tracking-wider">Rối lượng tử</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Sự kết nối tức thời giữa hai hạt bất chấp khoảng cách không gian.</p>
+            </div>
+
+            <div class="glass p-8 rounded-3xl hover:border-blue-500/50 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-lg bg-blue-500/10 flex items-center justify-center mb-6 text-blue-400 group-hover:bg-blue-500 group-hover:text-black transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 uppercase tracking-wider">Bất định</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Không bao giờ xác định được đồng thời vị trí và vận tốc của hạt.</p>
+            </div>
+
+            <div class="glass p-8 rounded-3xl hover:border-green-500/50 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-lg bg-green-500/10 flex items-center justify-center mb-6 text-green-400 group-hover:bg-green-500 group-hover:text-black transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.691.34a2 2 0 01-1.382.174l-2.387-.477a2 2 0 00-1.121.114l-1.382.46a2 2 0 00-1.102 2.148l.154.615" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 uppercase tracking-wider">Đường hầm</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Hạt có khả năng xuyên qua các rào cản năng lượng một cách kỳ diệu.</p>
+            </div>
+        </div>
+    </section>
+
+    [attachment_0](attachment)
+    <section id="thi-nghiem" class="max-w-7xl mx-auto py-24 px-6 grid md:grid-cols-2 gap-16 items-center">
+        <div class="order-2 md:order-1">
+            <h2 class="text-4xl font-bold mb-8 leading-tight">Thí Nghiệm <br><span class="text-cyan-400">Hai Khe (Double-Slit)</span></h2>
+            <p class="text-gray-400 mb-6 leading-relaxed">
+                Chứng minh tính lưỡng tính sóng-hạt huyền thoại. Khi không quan sát, electron hành xử như những con sóng tạo ra vân giao thoa. Khi có sự hiện diện của thiết bị đo, chúng lại hành xử như những hạt vật chất đơn thuần.
+            </p>
+            <div class="space-y-4">
+                <div class="flex items-center space-x-3 text-sm italic border-b border-white/5 pb-2">
+                    <span class="w-2 h-2 bg-cyan-500 rounded-full"></span>
+                    <span>Phát hiện bản chất thực tại thay đổi do người quan sát.</span>
+                </div>
+                <div class="flex items-center space-x-3 text-sm italic">
+                    <span class="w-2 h-2 bg-cyan-500 rounded-full"></span>
+                    <span>Cửa ngõ tiến vào các diễn giải lượng tử sâu sắc hơn.</span>
+                </div>
+            </div>
+        </div>
+        <div class="order-1 md:order-2 relative group">
+            <div class="absolute -inset-1 bg-cyan-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+            <div class="relative h-96 rounded-2xl overflow-hidden glass border-white/10 flex items-center justify-center">
+                <span class="text-gray-600 text-xs uppercase tracking-[0.5em]">Simulation Placeholder</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="glass border-t border-white/5 py-16 mt-24">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <h4 class="text-xl font-bold mb-6 italic">QUANTUM</h4>
+                <p class="text-sm text-gray-500 mb-6 leading-relaxed">Nội dung biên soạn bởi Lê Huy Hoàng.<br>Đại diện lớp 12TN1 - THPT Chi Lăng, An Giang.</p>
+                <div class="flex space-x-4 opacity-60">
+                    <div class="w-8 h-8 rounded-lg bg-white/10"></div>
+                    <div class="w-8 h-8 rounded-lg bg-white/10"></div>
+                    <div class="w-8 h-8 rounded-lg bg-white/10"></div>
+                </div>
+            </div>
+            <div>
+                <h5 class="text-sm font-bold mb-6 text-gray-300 uppercase tracking-widest">Liên kết</h5>
+                <ul class="text-sm text-gray-500 space-y-4">
+                    <li><a href="#" class="hover:text-cyan-400">Thư viện vật lý</a></li>
+                    <li><a href="#" class="hover:text-cyan-400">Phet Simulation</a></li>
+                    <li><a href="#" class="hover:text-cyan-400">Nghiên cứu khoa học</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-sm font-bold mb-6 text-gray-300 uppercase tracking-widest">Địa chỉ</h5>
+                <p class="text-sm text-gray-500 leading-relaxed italic">
+                    Trường THPT Chi Lăng, Tịnh Biên, An Giang.<br>
+                    Email: thepurgeer942008@gmail.com
+                </p>
+            </div>
+        </div>
+        <div class="text-center mt-16 pt-8 border-t border-white/5 text-[10px] text-gray-600 uppercase tracking-[0.3em]">
+            © 2026 Designed for the era of intelligence
+        </div>
+    </footer>
+
+</body>
+</html>
